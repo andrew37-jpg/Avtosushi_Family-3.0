@@ -1,0 +1,100 @@
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: sans-serif;
+}
+
+.header {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    background: rgba(0,0,0,0.7);
+    backdrop-filter: blur(10px);
+}
+
+.hero {
+    height: 100vh;
+    background:
+    linear-gradient(rgba(0,0,0,.7), rgba(0,0,0,.7)),
+    url('https://images.unsplash.com/photo-1579871494447-9811cf80d66c?q=80&w=1920');
+    background-size: cover;
+    background-position: center;
+    position: relative;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.hero-content {
+    text-align: center;
+    z-index: 2;
+}
+
+.hero-title {
+    font-size: 5rem;
+    font-weight: 900;
+    line-height: 1;
+}
+
+.hero-subtitle {
+    margin-top: 20px;
+    font-size: 1.5rem;
+    color: #d4d4d8;
+}
+
+.hero-btn {
+    margin-top: 40px;
+    padding: 16px 42px;
+    border-radius: 999px;
+    background: #f97316;
+    font-weight: bold;
+    transition: .3s;
+}
+
+.hero-btn:hover {
+    transform: scale(1.05);
+    background: #ea580c;
+}
+
+.section-title {
+    font-size: 2.5rem;
+    font-weight: 900;
+}
+
+.card {
+    background: #18181b;
+    border-radius: 24px;
+    overflow: hidden;
+    transition: .4s;
+    border: 1px solid rgba(255,255,255,.05);
+}
+
+.card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 20px 50px rgba(249,115,22,.2);
+}
+
+.card-image {
+    height: 220px;
+    background:
+    url('https://images.unsplash.com/photo-1611143669185-af224c5e3252?q=80&w=1200');
+    background-size: cover;
+    background-position: center;
+}
+
+.buy-btn {
+    width: 42px;
+    height: 42px;
+    border-radius: 50%;
+    background: #f97316;
+    font-size: 24px;
+    font-weight: bold;
+    transition: .3s;
+}
+
+.buy-btn:hover {
+    transform: rotate(90deg);
+}

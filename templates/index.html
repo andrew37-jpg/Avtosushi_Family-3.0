@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Автосуши Premium</title>
+
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+
+    <!-- GSAP -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+
+    <!-- ScrollTrigger -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+
+</head>
+
+<body class="bg-zinc-950 text-white overflow-x-hidden">
+
+<!-- HEADER -->
+
+<header class="header">
+
+    <div class="max-w-7xl mx-auto px-6 py-5 flex justify-between items-center">
+
+        <div class="flex items-center gap-3">
+
+            <div class="logo-circle"></div>
+
+            <h1 class="text-3xl font-black tracking-tight">
+                АВТОСУШИ
+            </h1>
+
+        </div>
+
+        <nav class="hidden lg:flex gap-8 text-sm uppercase tracking-wider text-zinc-300">
+
+            <a href="#rolls">Роллы</a>
+            <a href="#pizza">Пицца</a>
+            <a href="#burgers">Бургеры</a>
+            <a href="#drinks">Напитки</a>
+
+        </nav>
+
+    </div>
+
+</header>
+
+<!-- HERO -->
+
+<section class="hero">
+
+    <div class="hero-overlay"></div>
+
+    <div class="hero-content">
+
+        <span class="hero-badge">
+            Премиальная доставка еды
+        </span>
+
+        <h2 class="hero-title">
+            Доставка суши<br>
+            нового поколения
+        </h2>
+
+        <p class="hero-subtitle">
+            Сеты • Роллы • Пицца • Бургеры • Напитки
+        </p>
+
+        <button class="hero-btn">
+            Смотреть меню
+        </button>
+
+    </div>
+
+</section>
+
+<!-- MENU -->
+
+<section class="max-w-7xl mx-auto px-6 py-24">
+
+    <!-- РОЛЛЫ -->
+
+    <div id="rolls" class="mb-28">
+
+        <h2 class="section-title">Сеты / Роллы / Суши</h2>
+
+        <div class="cards-grid">
+
+            <!-- CARD -->
+
+            <div class="food-card">
+
+                <img
+                        src="https://images.unsplash.com/photo-1579871494447-9811cf80d66c?q=80&w=1200"
+                        class="food-image"
+                >
+
+                <div class="food-content">
+
+                    <h3 class="food-title">
+                        Черная жемчужина
+                    </h3>
+
+                    <p class="food-desc">
+                        Большой сет роллов
+                    </p>
+
+                    <div class="food-bottom">
+
+                        <span class="food-price">
+                            580 ₽
+                        </span>
+
+                        <button class="buy-btn">
+                            +
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <div class="food-card">
+
+                <img
+                        src="https://images.unsplash.com/photo-1611143669185-af224c5e3252?q=80&w=1200"
+                        class="food-image"
+                >
+
+                <div class="food-content">
+
+                    <h3 class="food-title">
+                        Белый тигр
+                    </h3>
+
+                    <p class="food-desc">
+                        Горячий ролл с сыром
+                    </p>
+
+                    <div class="food-bottom">
+
+                        <span class="food-price">
+                            420 ₽
+                        </span>
+
+                        <button class="buy-btn">
+                            +
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- ПИЦЦА -->
+
+    <div id="pizza" class="mb-28">
+
+        <h2 class="section-title">Автопицца</h2>
+
+        <div class="cards-grid">
+
+            <div class="food-card">
+
+                <img
+                        src="https://images.unsplash.com/photo-1513104890138-7c749659a591?q=80&w=1200"
+                        class="food-image"
+                >
+
+                <div class="food-content">
+
+                    <h3 class="food-title">
+                        Пепперони
+                    </h3>
+
+                    <p class="food-desc">
+                        Классическая острая пицца
+                    </p>
+
+                    <div class="food-bottom">
+
+                        <span class="food-price">
+                            415 ₽
+                        </span>
+
+                        <button class="buy-btn">
+                            +
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- БУРГЕРЫ -->
+
+    <div id="burgers">
+
+        <h2 class="section-title">Бургеры</h2>
+
+        <div class="cards-grid">
+
+            <div class="food-card">
+
+                <img
+                        src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?q=80&w=1200"
+                        class="food-image"
+                >
+
+                <div class="food-content">
+
+                    <h3 class="food-title">
+                        Чизбургер
+                    </h3>
+
+                    <p class="food-desc">
+                        Сочный бургер с сыром
+                    </p>
+
+                    <div class="food-bottom">
+
+                        <span class="food-price">
+                            320 ₽
+                        </span>
+
+                        <button class="buy-btn">
+                            +
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<script src="{{ url_for('static', filename='app.js') }}"></script>
+
+</body>
+</html>
